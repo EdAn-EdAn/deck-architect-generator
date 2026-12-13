@@ -1,0 +1,46 @@
+{
+  "project": "deck-architect-generator",
+  "source_artifacts": {
+    "test_morph_poc": {
+      "file": "test_morph.pptx",
+      "slides": 2,
+      "canvas_in": [13.333, 7.5],
+      "total_shapes": 4,
+      "shapes_per_slide": [2, 2],
+      "morph_duration_ms": 1500,
+      "morph_anchors_per_slide": [1, 1],
+      "notes_words_total": 0,
+      "file_size_bytes": 29635
+    },
+    "v1_timeline_deck": {
+      "file": "Evolution_of_Music_History.pptx",
+      "slides": 8,
+      "canvas_in": [13.333, 7.5],
+      "total_shapes": 84,
+      "shapes_per_slide": [11, 10, 10, 10, 10, 11, 11, 11],
+      "morph_duration_ms": 1200,
+      "morph_anchors_per_slide": [6, 3, 2, 2, 2, 2, 2, 2],
+      "notes_words_per_slide": [90, 72, 71, 78, 71, 84, 67, 83],
+      "notes_words_total": 616,
+      "file_size_bytes": 61992
+    },
+    "v2_obsidian_bento_deck": {
+      "file": "Evolution_of_Music_History_Redesign.pptx",
+      "slides": 8,
+      "canvas_in": [13.333, 7.5],
+      "total_shapes": 224,
+      "shapes_per_slide": [28, 28, 28, 27, 28, 28, 29, 28],
+      "morph_duration_ms": 1200,
+      "morph_anchors_per_slide": [3, 3, 3, 3, 3, 3, 3, 3],
+      "notes_words_per_slide": [72, 65, 58, 80, 66, 79, 66, 78],
+      "notes_words_total": 564,
+      "file_size_bytes": 2495854
+    }
+  },
+  "deltas_v1_to_v2": {
+    "shape_density_multiplier": 2.67,
+    "morph_anchor_consistency": "100% (3/3 anchors across all 8 slides)",
+    "embedded_archival_images": 8,
+    "architectural_grid_lines_per_slide": 9
+  }
+}
