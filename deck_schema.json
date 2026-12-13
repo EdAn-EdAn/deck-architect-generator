@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0.0",
+  "deck_title": "The Universal Frequency — Anthropology of Sound",
+  "canvas": {
+    "aspect_ratio": "16:9",
+    "width_inches": 13.333,
+    "height_inches": 7.5,
+    "blank_layout_index": 6
+  },
+  "architectural_grid": {
+    "vertical_lines_in": [2.2, 4.4, 6.6, 8.8, 11.0],
+    "horizontal_lines_in": [1.2, 2.7, 4.2, 5.7],
+    "stroke_width_in": 0.015
+  },
+  "palette_tokens": {
+    "bg_obsidian": "#090D16",
+    "grid_hairline": "#161F30",
+    "card_surface": "#101726",
+    "card_border": "#23304A",
+    "accent_gold": "#F59E0B",
+    "accent_gold_light": "#FBBF24",
+    "accent_cyan": "#06B6D4",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#94A3B8",
+    "text_muted": "#64748B"
+  },
+  "morph_spec": {
+    "namespace": "http://schemas.microsoft.com/office/powerpoint/2015/09/main",
+    "option": "byObject",
+    "duration_ms": 1200,
+    "fallback": "fade",
+    "tracked_anchors": [
+      "!!active_nav_pill",
+      "!!hero_photo_frame",
+      "!!footer_pill"
+    ]
+  },
+  "navbar_tabs": [
+    { "index": 0, "label": "OVERVIEW", "left_in": 4.3, "width_in": 1.05 },
+    { "index": 1, "label": "01 ORIGINS", "left_in": 5.4, "width_in": 1.05 },
+    { "index": 2, "label": "02 ANTIQUITY", "left_in": 6.5, "width_in": 1.15 },
+    { "index": 3, "label": "03 NOTATION", "left_in": 7.7, "width_in": 1.15 },
+    { "index": 4, "label": "04 CLASSICAL", "left_in": 8.9, "width_in": 1.15 },
+    { "index": 5, "label": "05 RECORDED", "left_in": 10.1, "width_in": 1.15 },
+    { "index": 6, "label": "06 DIGITAL", "left_in": 11.3, "width_in": 1.05 },
+    { "index": 7, "label": "07 AI", "left_in": 12.4, "width_in": 0.65 }
+  ],
+  "media_frame": {
+    "inset_margin_in": 0.08,
+    "border_pt": 1.5,
+    "left_layout": { "left_in": 0.8, "top_in": 1.2, "width_in": 4.5, "height_in": 5.3 },
+    "right_layout": { "left_in": 8.0, "top_in": 1.2, "width_in": 4.5, "height_in": 5.3 }
+  }
+}
