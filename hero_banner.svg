@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="auto">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E7DFCE" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm Parchment Ligne-Claire Canvas -->
+  <rect width="1200" height="360" rx="16" fill="#FBF7EE"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="15" fill="none" stroke="#18181B" stroke-width="3"/>
+
+  <!-- Left Content Block -->
+  <rect x="52" y="48" width="220" height="28" rx="6" fill="#F59E0B" stroke="#18181B" stroke-width="2.5"/>
+  <text x="162" y="67" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#18181B" text-anchor="middle" letter-spacing="1.2">OOXML MORPH ENGINE</text>
+
+  <text x="52" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="900" fill="#18181B">Deck Architect</text>
+  <text x="52" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="900" fill="#0F172A">Generator</text>
+
+  <text x="52" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" fill="#3F3F46">Programmatic 16:9 PowerPoint synthesis with hairline</text>
+  <text x="52" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" fill="#3F3F46">architectural grids, bento cards, and p159:morph transitions.</text>
+
+  <!-- Metric Pills -->
+  <g transform="translate(52, 282)">
+    <rect x="3" y="3" width="142" height="36" rx="8" fill="#18181B"/>
+    <rect x="0" y="0" width="142" height="36" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5"/>
+    <text x="71" y="23" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#18181B" text-anchor="middle">13.333" x 7.5"</text>
+  </g>
+  <g transform="translate(212, 282)">
+    <rect x="3" y="3" width="150" height="36" rx="8" fill="#18181B"/>
+    <rect x="0" y="0" width="150" height="36" rx="8" fill="#FEF3C7" stroke="#18181B" stroke-width="2.5"/>
+    <text x="75" y="23" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#18181B" text-anchor="middle">224 Shapes / 8 Slides</text>
+  </g>
+  <g transform="translate(380, 282)">
+    <rect x="3" y="3" width="156" height="36" rx="8" fill="#18181B"/>
+    <rect x="0" y="0" width="156" height="36" rx="8" fill="#E0F2FE" stroke="#18181B" stroke-width="2.5"/>
+    <text x="78" y="23" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#18181B" text-anchor="middle">1200ms Morph XML</text>
+  </g>
+
+  <!-- Right Illustration: Two Morphing Slides -->
+  <!-- Slide A (Back) -->
+  <g transform="translate(650, 44)">
+    <rect x="6" y="6" width="320" height="190" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="320" height="190" rx="10" fill="#090D16" stroke="#18181B" stroke-width="3"/>
+    <!-- Navbar -->
+    <rect x="16" y="14" width="288" height="18" rx="5" fill="#101726" stroke="#23304A" stroke-width="1"/>
+    <rect x="120" y="16" width="44" height="14" rx="4" fill="#F59E0B"/>
+    <!-- Photo Left -->
+    <rect x="16" y="42" width="104" height="120" rx="6" fill="#101726" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="24" y="50" width="88" height="90" rx="3" fill="#1E293B"/>
+    <!-- Bento Right -->
+    <rect x="132" y="42" width="172" height="24" rx="4" fill="#F8FAFC"/>
+    <rect x="132" y="76" width="172" height="38" rx="6" fill="#101726" stroke="#23304A" stroke-width="1.5"/>
+    <rect x="132" y="122" width="172" height="40" rx="6" fill="#101726" stroke="#06B6D4" stroke-width="1.5"/>
+  </g>
+
+  <!-- Morph Arrow -->
+  <path d="M 850 248 Q 890 258 910 232" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="916,224 902,231 914,240" fill="#F59E0B" stroke="#18181B" stroke-width="1.5"/>
+
+  <!-- Slide B (Front) -->
+  <g transform="translate(820, 126)">
+    <rect x="6" y="6" width="328" height="194" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="328" height="194" rx="10" fill="#090D16" stroke="#18181B" stroke-width="3"/>
+    <!-- Navbar with Glided Pill -->
+    <rect x="16" y="14" width="296" height="18" rx="5" fill="#101726" stroke="#23304A" stroke-width="1"/>
+    <rect x="236" y="16" width="44" height="14" rx="4" fill="#F59E0B"/>
+    <!-- Bento Left -->
+    <rect x="16" y="42" width="174" height="24" rx="4" fill="#F8FAFC"/>
+    <rect x="16" y="76" width="83" height="38" rx="6" fill="#101726" stroke="#06B6D4" stroke-width="1.5"/>
+    <rect x="107" y="76" width="83" height="38" rx="6" fill="#101726" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect x="16" y="122" width="83" height="40" rx="6" fill="#101726" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect x="107" y="122" width="83" height="40" rx="6" fill="#101726" stroke="#23304A" stroke-width="1.5"/>
+    <!-- Photo Right -->
+    <rect x="204" y="42" width="108" height="120" rx="6" fill="#101726" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="212" y="50" width="92" height="90" rx="3" fill="#1E293B"/>
+    <!-- Footer Pill -->
+    <rect x="104" y="170" width="120" height="14" rx="4" fill="#101726" stroke="#23304A" stroke-width="1"/>
+  </g>
+</svg>
