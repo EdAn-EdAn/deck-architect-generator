@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="auto">
+  <rect width="1200" height="420" rx="14" fill="#FBF7EE" stroke="#18181B" stroke-width="3"/>
+
+  <text x="48" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="900" fill="#18181B">Observed Deck Metrics: v1 Timeline vs. v2 Obsidian Bento</text>
+  <text x="48" y="74" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#52525B">Measured directly from generated 8-slide 16:9 .pptx artifacts (13.333" x 7.5")</text>
+
+  <!-- Card 1: Total Shapes -->
+  <g transform="translate(48, 106)">
+    <rect x="5" y="5" width="340" height="270" rx="12" fill="#18181B"/>
+    <rect x="0" y="0" width="340" height="270" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+    <text x="24" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#18181B">Total Shapes (8 Slides)</text>
+    <text x="24" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#52525B">2.67x structural density with grid + bento</text>
+
+    <!-- Bars -->
+    <text x="24" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#3F3F46">v1 Timeline (build_deck.py)</text>
+    <rect x="24" y="116" width="105" height="30" rx="6" fill="#94A3B8" stroke="#18181B" stroke-width="2"/>
+    <text x="140" y="137" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">84 (10.5/slide)</text>
+
+    <text x="24" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#3F3F46">v2 Obsidian Bento (build_deck_v2.py)</text>
+    <rect x="24" y="192" width="280" height="30" rx="6" fill="#F59E0B" stroke="#18181B" stroke-width="2"/>
+    <text x="34" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">224 (28.0/slide)</text>
+  </g>
+
+  <!-- Card 2: Morph Anchor Consistency -->
+  <g transform="translate(430, 106)">
+    <rect x="5" y="5" width="340" height="270" rx="12" fill="#18181B"/>
+    <rect x="0" y="0" width="340" height="270" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+    <text x="24" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#18181B">Morph Anchor Parity (!!)</text>
+    <text x="24" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#52525B">Consecutive slide pairing across 8 slides</text>
+
+    <text x="24" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#3F3F46">v1 (varies 6 -> 3 -> 2 anchors)</text>
+    <rect x="24" y="116" width="160" height="30" rx="6" fill="#94A3B8" stroke="#18181B" stroke-width="2"/>
+    <text x="194" y="137" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">21 total</text>
+
+    <text x="24" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#3F3F46">v2 (3/3 locked on every slide)</text>
+    <rect x="24" y="192" width="280" height="30" rx="6" fill="#06B6D4" stroke="#18181B" stroke-width="2"/>
+    <text x="34" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">24 total (100% parity)</text>
+  </g>
+
+  <!-- Card 3: Artifact & Notes Specs -->
+  <g transform="translate(812, 106)">
+    <rect x="5" y="5" width="340" height="270" rx="12" fill="#18181B"/>
+    <rect x="0" y="0" width="340" height="270" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="3"/>
+    <text x="24" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#18181B">Output &amp; Notes Coverage</text>
+    <text x="24" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#52525B">Speaker script + embedded archival assets</text>
+
+    <rect x="24" y="88" width="292" height="48" rx="8" fill="#FEF3C7" stroke="#18181B" stroke-width="2"/>
+    <text x="38" y="117" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">v1 Notes: 616 words (62 KB .pptx)</text>
+
+    <rect x="24" y="150" width="292" height="48" rx="8" fill="#DCFCE7" stroke="#18181B" stroke-width="2"/>
+    <text x="38" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B">v2 Notes: 564 words (2.50 MB .pptx)</text>
+
+    <rect x="24" y="212" width="292" height="40" rx="8" fill="#E0F2FE" stroke="#18181B" stroke-width="2"/>
+    <text x="38" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#18181B">8 Embedded Photos + 1200ms Morph</text>
+  </g>
+</svg>
